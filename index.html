@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Raycasting Engine Lab</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header>
+    <h1>Raycasting Engine Lab</h1>
+    <p>Build a retro 2.5D renderer with grid-based ray marching and minimap navigation.</p>
+  </header>
+
+  <main>
+    <section class="panel view">
+      <h2>First-Person View</h2>
+      <canvas id="view" width="900" height="420"></canvas>
+    </section>
+
+    <section class="panel side">
+      <h2>Minimap + Controls</h2>
+      <canvas id="map" width="280" height="280"></canvas>
+      <p>Use <strong>W/S</strong> to move and <strong>A/D</strong> to rotate.</p>
+      <article class="stats">
+        <p>FPS: <strong id="fps">0</strong></p>
+        <p>Position: <strong id="pos">0,0</strong></p>
+        <p>Heading: <strong id="heading">0</strong></p>
+      </article>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>
